@@ -205,6 +205,10 @@ pharmapro-assistant/
 ---
 
 ## 👤 Author: Khadija Faisal
-    **Email:** khadijafaysal44@gmail.com
-    **Github:** https://github.com/khadijja1
-    **linkedin:** www.linkedin.com/in/khadijjafaisal
+
+## Email: 
+khadijafaysal44@gmail.com
+## Github: 
+https://github.com/khadijja1
+## linkedin: 
+www.linkedin.com/in/khadijjafaisal
