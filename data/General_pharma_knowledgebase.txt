@@ -1,0 +1,69 @@
+# GENERAL PHARMA KNOWLEDGE BASE (SUPPLEMENTARY)
+
+## 1. WHAT IS THE PHARMACEUTICAL INDUSTRY?
+The pharmaceutical industry covers the research, development, manufacturing,
+marketing, and distribution of medicines. Key activities include:
+- Research & Development (R&D): discovering and testing new drugs
+- Manufacturing: producing medicines at scale under quality standards
+- Distribution: moving products from manufacturers to pharmacies, hospitals,
+  and patients through distributors and wholesalers
+- Marketing & Sales: promoting products to healthcare providers and patients
+
+Common categories of pharma companies include:
+- Originator/Research-based companies (develop new branded drugs)
+- Generic manufacturers (produce equivalents of off-patent branded drugs)
+- Distributors and franchise/marketing companies (handle local sales,
+  distribution, and brand promotion on behalf of manufacturers)
+
+## 2. PAKISTAN'S PHARMACEUTICAL REGULATORY FRAMEWORK
+
+### Regulatory Authority
+- The pharmaceutical sector in Pakistan is regulated by the **Drug Regulatory
+  Authority of Pakistan (DRAP)**, established under the DRAP Act, 2012.
+- DRAP operates as an autonomous body under the Ministry of National Health
+  Services, Regulations & Coordination.
+- The legal foundation for drug regulation in Pakistan is the **Drugs Act, 1976**.
+- DRAP is responsible for licensing manufacturers, registering drugs,
+  monitoring drug quality, and pharmacovigilance (drug safety monitoring).
+
+### Licensing Forms (General Reference)
+Pakistan's drug licensing system uses numbered forms for different categories
+of activity. Note: exact form numbers can vary slightly by province (each
+province has its own Drug Rules), so the following should be treated as
+general guidance, not a definitive legal reference:
+- Forms in the range of **Form 5-9** are generally associated with applying
+  for and obtaining various types of Drug Sale Licenses (e.g., retail,
+  wholesale/distribution, pharmacy).
+- **Form 7** is commonly associated with licenses for sale of medicines by
+  importers, exporters, and manufacturers (wholesale-level activity).
+- **Form 11** is commonly associated with licenses related to the sale,
+  storage, and distribution of drugs, including narcotics/controlled
+  substances in some provincial rules.
+- For business-specific compliance (such as Canriv Healthcare's franchising
+  process), refer to Section 1 (Basic Business Profile) and Section 4 (FAQs)
+  of the main knowledge base, which describe how these forms are used in
+  practice for distributor onboarding.
+
+### Key Industry Facts
+- Pakistan has several hundred actively operating drug manufacturing licenses
+  and registers thousands of medicines annually.
+- A significant majority of medicines sold in Pakistan are domestically
+  manufactured, though most Active Pharmaceutical Ingredients (APIs) used in
+  local manufacturing are imported.
+- Common challenges in the sector include drug shortages (including some
+  essential/life-saving medicines), counterfeit products, and ongoing efforts
+  to strengthen regulatory enforcement.
+
+## 3. COMMON INDUSTRY TERMS (GENERAL)
+- **Distributor**: A business that purchases pharmaceutical products in bulk
+  from manufacturers and supplies them to pharmacies, hospitals, or smaller
+  distributors within a defined area.
+- **Franchise/Pharma Marketing Company**: A business that takes on rights to
+  market, promote, and sell specific pharmaceutical brands (often manufactured
+  by a third party) within a defined territory, while the manufacturing itself
+  may be done by a separate contract manufacturer.
+- **GMP (Good Manufacturing Practice)**: A set of quality standards that
+  manufacturers must follow to ensure products are consistently produced and
+  controlled according to quality standards.
+- **Pharmacovigilance**: The science of monitoring the effects of medicines
+  after they have been licensed for use, to detect and respond to safety issues.
